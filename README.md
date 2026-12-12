@@ -10,10 +10,13 @@ Aplikasi web berbasis **Laravel** dan **MySQL** untuk mengelola inventaris dan p
 
 ## 🛠️ Teknologi yang Digunakan
 - **Backend:** PHP, Laravel
-- **Frontend:** Blade Template, Tailwind CSS / Bootstrap, JavaScript
+- **Frontend:** Blade Template, Tailwind CSS, JavaScript
 - **Database:** MySQL
 
 ## 🚀 Cara Menjalankan di Lokal
 1. Clone repository ini:
-   ```bash
-   git clone [https://github.com/aisyahbunga-codes/manajemen-data-buku.git](https://github.com/aisyahbunga-codes/manajemen-data-buku.git)
+   `git clone https://github.com/aisyahbunga-codes/manajemen-data-buku.git`
+2. Masuk ke direktori proyek dan install dependensi:
+   `cd manajemen-data-buku` lalu jalankan `composer install` dan `npm install`
+3. Salin file `.env.example` menjadi `.env` lalu jalankan `php artisan key:generate`
+4. Atur koneksi database pada file `.env`, lalu jalankan `php artisan migrate` dan `php artisan serve`
